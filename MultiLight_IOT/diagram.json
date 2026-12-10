@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "author": "Avanish",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-rgb-led", "id": "rgb1", "top": 20, "left": -190, "attrs": { "common": "cathode" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 90, "left": -120, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 90, "left": -100, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 90, "left": -80, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    ["esp:25", "r1:1", "red", []],
+    ["esp:26", "r2:1", "green", []],
+    ["esp:27", "r3:1", "blue", []],
+    ["r1:2", "rgb1:R", "red", []],
+    ["r2:2", "rgb1:G", "green", []],
+    ["r3:2", "rgb1:B", "blue", []],
+    ["rgb1:COM", "esp:GND.1", "black", []]
+  ],
+  "dependencies": {}
+}
