@@ -151,7 +151,6 @@ private fun LumiScreen(
                 .padding(24.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Text("PhoneNode", fontSize = 30.sp, fontWeight = FontWeight.Bold)
             Text("Smart IoT Light Controller", color = Color.White.copy(alpha = 0.6f))
 
             Spacer(Modifier.height(10.dp))
