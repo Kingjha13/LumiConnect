@@ -25,9 +25,9 @@ The app runs on a real Android phone and controls an ESP32 + RGB LED running in 
 
 <table>
   <tr>
-    <td align="center"><img src="Img1.jpg" width="250" alt="Yellow at 30 percent"/></td>
+    <td align="center"><img src="Img3.jpg" width="250" alt="Yellow at 30 percent"/></td>
     <td align="center"><img src="Img2.jpg" width="250" alt="Purple at 96 percent"/></td>
-    <td align="center"><img src="Img3.jpg" width="250" alt="Pink at 100 percent"/></td>
+    <td align="center"><img src="Img1.jpg" width="250" alt="Pink at 100 percent"/></td>
   </tr>
   <tr>
     <td align="center"><b>🟡 Yellow · 30%</b><br/><sub>Low brightness, dim LED</sub></td>
