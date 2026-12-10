@@ -17,13 +17,13 @@ class MqttManager(
 
     private val client = MqttAsyncClient(
         "tcp://test.mosquitto.org:1883",
-        "PhoneNode-Android-${UUID.randomUUID()}",
+        "LumiConnect-Android-${UUID.randomUUID()}",
         MemoryPersistence()
     )
 
     fun connect() {
 
-        client.setCallback(object : MqttCallbackExtended {
+        client.setCallback(object : MqttCallbackExtended{
 
             override fun connectComplete(
                 reconnect: Boolean,
@@ -36,6 +36,7 @@ class MqttManager(
             override fun connectionLost(cause: Throwable?) {
                 onConnected(false)
             }
+
 
             override fun messageArrived(
                 topic: String?,
